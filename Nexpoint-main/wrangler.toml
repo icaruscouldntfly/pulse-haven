@@ -1,0 +1,14 @@
+name = "nexpoint-pages"
+compatibility_date = "2025-11-17"
+
+# Replace with your Cloudflare Account ID
+account_id = "8db4e16cd41169107e9afe53253b4746"
+
+# Use an array of D1 database tables (Wrangler expects an array of tables).
+# Bind the D1 database named `nexpoint_db` to the runtime binding "DB".
+# Make sure the database exists in your Cloudflare account. The binding name
+# must match the `env.DB` usage in `functions/api/invoices.ts`.
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nexpoint_db"
